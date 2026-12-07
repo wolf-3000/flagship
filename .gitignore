@@ -1,0 +1,10 @@
+# AVR build output
+*.o
+*.elf
+*.hex
+*.map
+*.lst
+
+# C build output
+build/
+*.out
