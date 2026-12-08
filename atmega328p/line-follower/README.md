@@ -31,8 +31,8 @@ Each subsystem is first built and tested standalone, then integrated here.
 | I2C + SSD1306 display | ✅ [avr-drivers](https://github.com/wolf-3000/avr-drivers) | ⬜ |
 | QTR-8A sensor read + calibration | ⬜ | ⬜ |
 | Line position from the sensor array | ⬜ | ⬜ |
-| Fixed-rate control loop (timer tick) | ⬜ | ⬜ |
-| PID controller | ⬜ | ⬜ |
+| Fixed-rate control loop (timer tick) | ✅ Timer1 CTC, 10 ms tick, verified on the logic analyzer | ⬜ |
+| PID controller | ✅ [avr-drivers/pid](https://github.com/wolf-3000/avr-drivers/tree/main/pid) (anti-windup, filtered D, kick protection) | ⬜ |
 | Telemetry over UART → live plot on PC for tuning | ⬜ | ⬜ |
 
 **Later:** a second mode where the robot is remote-controlled instead of following the line.

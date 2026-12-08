@@ -33,5 +33,5 @@ flagship/
 ## Related repos
 
 - [microprocessor_101](https://github.com/wolf-3000/microprocessor_101): small embedded projects, Arduino and register-level
-- [avr-drivers](https://github.com/wolf-3000/avr-drivers): reusable bare-metal AVR drivers (UART, I2C, SSD1306)
+- [avr-drivers](https://github.com/wolf-3000/avr-drivers): reusable bare-metal AVR drivers (UART, I2C, SSD1306, PID)
 - [c-journey](https://github.com/wolf-3000/c-journey): C language exercises, unit by unit
